@@ -1,0 +1,50 @@
+
+
+.tittle{
+
+    font-family: "Homer Simpson UI";
+
+}
+
+body{
+    font-family: Arial;
+background-color: lightgrey;
+
+
+
+}
+.hbo{
+    font-family: "Segoe UI";
+    color: purple;
+
+}
+
+.prime{
+    font-family: "Segoe UI";
+    color: skyblue;
+
+}
+
+header.banner  {
+    background-color:gray;
+    width: 1000px;
+    height: 100;
+
+
+
+}
+
+
+.banner img{
+
+width: 200;
+height: 150px;
+
+}
+
+
+p{
+color: brown;
+margin-bottom: 10px;
+
+}
